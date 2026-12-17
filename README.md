@@ -22,3 +22,7 @@ A fast, privacy-friendly website for three holiday apartments in Zadar's Old Tow
 - **AI for the messy parts, code for the rules.** Let models interpret human language; keep validation, deduplication and side effects deterministic.
 - **People first.** Human approval before anything goes public, test environments that can't reach real users, and analytics that load only after consent.
 - **Write down the why.** Both projects keep a decision log, so the next person (or the next AI agent) knows why things are the way they are.
+
+## Get in touch
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-petar--garzina-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/petar-garzina/)
