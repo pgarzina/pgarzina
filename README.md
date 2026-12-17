@@ -12,7 +12,7 @@ An AI-assisted ferry disruption monitor for the island of Premuda. It watches th
 
 ### 🏖️ [Pyrotima Apartments](https://github.com/pgarzina/pyrotima-apts-website)
 
-A fast, privacy-friendly website for three holiday apartments in Zadar's Old Town, live at [pyrotima.apartments](https://pyrotima.apartments). Built end to end with AI agents, from design through booking integration, consent-first analytics, SEO and automatic deployment.
+A fast, privacy-friendly website for three holiday apartments in Zadar's Old Town, live at [pyrotima.apartments](https://pyrotima.apartments). Built end to end with AI agents: ChatGPT for meta prompting and planning, Claude Design for the visual design, and Claude Code for implementation, covering booking integration, consent-first analytics, SEO and automatic deployment.
 
 `Astro` `TypeScript` `CSS` `Cloudflare Workers` `Rentlio` `GA4`
 
@@ -22,3 +22,7 @@ A fast, privacy-friendly website for three holiday apartments in Zadar's Old Tow
 - **AI for the messy parts, code for the rules.** Let models interpret human language; keep validation, deduplication and side effects deterministic.
 - **People first.** Human approval before anything goes public, test environments that can't reach real users, and analytics that load only after consent.
 - **Write down the why.** Both projects keep a decision log, so the next person (or the next AI agent) knows why things are the way they are.
+
+## Get in touch
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-petar--garzina-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/petar-garzina/)
